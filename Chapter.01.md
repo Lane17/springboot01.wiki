@@ -8,3 +8,5 @@
 |   |java class, libraries, resources, metadata file모두 포함 | 배포디스크립터가 있음 (web.xml) |
 
 ### Spring Actuator 역할 
+* application 상태를 종합적으로 정리해서 제공
+* health check
