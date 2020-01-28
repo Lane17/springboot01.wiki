@@ -91,15 +91,18 @@ java -jar ... -D spring.profiles.active=dev
 번외
 
 # Gradle 설정
-* implementation : dependency change 발생 시 recompile의 전파 범위가 적다.
-* testImplementation
-* testRuntimeOnly
-* annotationProcessor
+* compile -> implementation 으로 대체
+* implementation 
 * compileOnly
-* compile : 현재 지원 중지
-* runtime
+* annotationProcessor
+* runtimeOnly
+* testImplementation
+* testCompileOnly
+
+Link : [Gradle setting][gradlelink1], [Gradle dependency][gradlelink2]
+
+[gradlelink1]: https://docs.gradle.org/current/userguide/java_library_plugin.html#sec:java_library_configurations_graph
+
+[gradlelink2]: https://docs.gradle.org/current/userguide/core_dependency_management.html
 
 
-Link : [Gradle][gradlelink]
-
-[gradlelink]: https://docs.gradle.org/current/userguide/java_library_plugin.html#sec:java_library_configurations_graph
