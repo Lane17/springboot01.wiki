@@ -86,3 +86,20 @@ java -jar ... -D spring.profiles.active=dev
   - META-INF/spring.factories : EnableAutoConfiguration 자동설정할 타깃 클래스
   - META-INF/spring-configuration-metadata.json : 자동 설정에 사용할 프로퍼티 정의 파일
   - org/springframework/boot/autoconfigure : 미리 구현해놓은 자동 설정 리스트
+
+---
+번외
+
+# Gradle 설정
+* implementation : dependency change 발생 시 recompile의 전파 범위가 적다.
+* testImplementation
+* testRuntimeOnly
+* annotationProcessor
+* compileOnly
+* compile : 현재 지원 중지
+* runtime
+
+
+Link : [Gradle][gradlelink]
+
+[gradlelink]: https://docs.gradle.org/current/userguide/java_library_plugin.html#sec:java_library_configurations_graph
