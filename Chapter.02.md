@@ -99,10 +99,22 @@ java -jar ... -D spring.profiles.active=dev
 * testImplementation
 * testCompileOnly
 
-Link : [Gradle setting][gradlelink1], [Gradle dependency][gradlelink2]
+Reference : [Gradle setting][gradlelink1], [Gradle dependency][gradlelink2]
 
 [gradlelink1]: https://docs.gradle.org/current/userguide/java_library_plugin.html#sec:java_library_configurations_graph
 
 [gradlelink2]: https://docs.gradle.org/current/userguide/core_dependency_management.html
 
+# 의존성 관리
+
+> 빌드관리 :
+dependency(의존성), publication(발행)
+
+> dependency :
+dependency resolution : 프로젝트에 필요한 라이브러리 받기
+transitive dependencies : 라이브러리 실행에 필요한 다른 라이브러리 받기
+
+Reference :  [의존성][resolution]
+
+[resolution]: https://m.blog.naver.com/PostView.nhn?blogId=fltltmxjs&logNo=80196592289&proxyReferer=https%3A%2F%2Fwww.google.com%2F
 
